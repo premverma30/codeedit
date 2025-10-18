@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="flex justify-center items-center h-screen">
       <Button>
-        Yes Bro
+        Yes Bro yes 
       </Button>
     </div>
   );
